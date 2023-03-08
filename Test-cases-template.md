@@ -1,0 +1,37 @@
+**Preconditions**:
+- The user is is logged in.
+- [...]
+
+**Test case #1**
+- Navigate to the [...] page.
+- [...]
+
+Expected result: [...]
+Actual result: [when the test case failed, attach a screenshot if possible]
+
+Browsers:
+- Chrome [version]
+    - desktop [pass/fail]
+    - mobile (min width: 320px) [passed/failed]
+- Firefox [version]
+    - desktop [pass/fail]
+    - mobile (min width: 320px) [passed/failed]
+
+**Test case #2**
+- Navigate to the [...] page.
+- [...]
+
+Expected result: [...]
+Actual result: [when the test case failed, attach a screenshot if possible]
+
+Browsers:
+- Chrome [version]
+    - desktop [passed/failed]
+    - mobile (min width: 320px) [passed/failed]
+- Firefox [version]
+    - desktop [pass/fail]
+    - mobile (min width: 320px) [passed/failed]
+
+===
+
+**Test result**: [passed/failed]
