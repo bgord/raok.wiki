@@ -3,8 +3,8 @@
 - [...]
 
 **Test case #1** [description] [failed/passed]
-- Navigate to the [...] page.
-- [...]
+1. Navigate to the [...] page.
+2. [...]
 
 Expected result: [...]
 
@@ -19,8 +19,8 @@ Browsers:
     - mobile (min width: 320px) [passed/failed]
 
 **Test case #2** [description] [failed/passed]
-- Navigate to the [...] page.
-- [...]
+1. Navigate to the [...] page.
+2. [...]
 
 Expected result: [...]
 
