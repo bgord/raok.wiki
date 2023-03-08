@@ -12,10 +12,10 @@ Actual result: [when the test case failed, attach a screenshot if possible]
 
 Browsers:
 - Chrome [version]
-    - desktop [pass/fail]
+    - desktop [passed/failed]
     - mobile (min width: 320px) [passed/failed]
 - Firefox [version]
-    - desktop [pass/fail]
+    - desktop [passed/failed]
     - mobile (min width: 320px) [passed/failed]
 
 **Test case 2**: [description] [failed/passed]
