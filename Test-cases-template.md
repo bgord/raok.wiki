@@ -7,6 +7,7 @@
 - [...]
 
 Expected result: [...]
+
 Actual result: [when the test case failed, attach a screenshot if possible]
 
 Browsers:
@@ -22,6 +23,7 @@ Browsers:
 - [...]
 
 Expected result: [...]
+
 Actual result: [when the test case failed, attach a screenshot if possible]
 
 Browsers:
