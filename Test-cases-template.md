@@ -8,7 +8,7 @@
 
 Expected result: [...]
 
-Actual result: [failed/passed] [when the test case failed, attach a screenshot if possible]
+Actual result: [passed/failed] [when the test case failed, attach a screenshot if possible]
 
 Browsers:
 - Chrome [version]
@@ -24,7 +24,7 @@ Browsers:
 
 Expected result: [...]
 
-Actual result: [failed/passed] [when the test case failed, attach a screenshot if possible]
+Actual result: [passed/failed] [when the test case failed, attach a screenshot if possible]
 
 Browsers:
 - Chrome [version]
