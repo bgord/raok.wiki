@@ -29,7 +29,7 @@ Browsers:
     - desktop [passed/failed]
     - mobile (min width: 320px) [passed/failed]
 - Firefox [version]
-    - desktop [pass/fail]
+    - desktop [passed/failed]
     - mobile (min width: 320px) [passed/failed]
 
 ===
