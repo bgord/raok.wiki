@@ -2,7 +2,7 @@
 - The user is is logged in.
 - [...]
 
-**Test case #1** [...] [failed/passed]
+**Test case #1** [description] [failed/passed]
 - Navigate to the [...] page.
 - [...]
 
@@ -18,7 +18,7 @@ Browsers:
     - desktop [pass/fail]
     - mobile (min width: 320px) [passed/failed]
 
-**Test case #2** [...] [failed/passed]
+**Test case #2** [description] [failed/passed]
 - Navigate to the [...] page.
 - [...]
 
