@@ -2,13 +2,13 @@
 - The user is logged in.
 - [...]
 
-**Test case 1**: [description] [failed/passed]
+**Test case 1**: [description]
 1. Navigate to the [...] page.
 2. [...]
 
 Expected result: [...]
 
-Actual result: [when the test case failed, attach a screenshot if possible]
+Actual result: [failed/passed] [when the test case failed, attach a screenshot if possible]
 
 Browsers:
 - Chrome [version]
@@ -18,13 +18,13 @@ Browsers:
     - desktop [passed/failed]
     - mobile (min width: 320px) [passed/failed]
 
-**Test case 2**: [description] [failed/passed]
+**Test case 2**: [description]
 1. Navigate to the [...] page.
 2. [...]
 
 Expected result: [...]
 
-Actual result: [when the test case failed, attach a screenshot if possible]
+Actual result: [failed/passed] [when the test case failed, attach a screenshot if possible]
 
 Browsers:
 - Chrome [version]
