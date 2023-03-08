@@ -1,5 +1,5 @@
 **Preconditions**:
-- The user is is logged in.
+- The user is logged in.
 - [...]
 
 **Test case #1** [description] [failed/passed]
